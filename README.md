@@ -1,4 +1,4 @@
-# ignav-com
+# Ignav
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,40 +64,50 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ignav provides a self‑serve API delivering real‑time flight price data and direct booking links. Developers can search one‑way, round‑trip, multi‑city, and open‑jaw fares, retrieve cheapest‑date options, and obtain affiliate booking URLs. The service offers a free tier with 1,000 requests and usage‑based pricing thereafter, with no monthly minimums or hard rate limits. Documentation includes quickstart guides, API reference, and example code.
+Ignav offers a public API that supplies real‑time flight pricing information, airport lookup, and booking link generation. The service supports searches for one‑way, round‑trip, multi‑city and open‑jaw itineraries, as well as cheapest‑date and award‑points queries. A free tier provides up to 1,000 requests per month, after which usage‑based pricing applies without minimum commitments. Documentation includes quickstart guides, API reference, and example code to help developers integrate flight data into their applications.
 
-**Areas:** Company · Flight · Travel · API · Pricing · Data
+**Areas:** Company · Flights · Travel · Pricing · Data
 
-## ignav-com on APIs.io
+## Ignav on APIs.io
 
-Everything profiled for ignav-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ignav-com/](https://apis.io/providers/ignav-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Ignav is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ignav-com/](https://apis.io/providers/ignav-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (4)
 
 - [ignav-com Airports API](https://apis.io/apis/ignav-com/ignav-com-airports-api/) — The Airports API from ignav-com — 1 operation(s) for airports.
 - [ignav-com Fares API](https://apis.io/apis/ignav-com/ignav-com-fares-api/) — The Fares API from ignav-com — 5 operation(s) for fares.
 - [ignav-com Health API](https://apis.io/apis/ignav-com/ignav-com-health-api/) — The Health API from ignav-com — 1 operation(s) for health.
+- [Ignav Status API](https://apis.io/apis/ignav-com/ignav-com-status-api/) — The Status API from Ignav, for status.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [ignav-com-mcp.yml](https://apis.io/servers/ignav-com/ignav-com-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ignav Com Agentic Access](https://apis.io/agentic-access/ignav-com/ignav-com-agentic-access/)
+- [Ignav Agentic Access](https://apis.io/agentic-access/ignav-com/ignav-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [AirportModel](https://apis.io/schemas/ignav-com/ignav-com-airport-model/)
 - [BookingLinksRequest](https://apis.io/schemas/ignav-com/ignav-com-booking-links-request/)
 - [CheapestDatesRequest](https://apis.io/schemas/ignav-com/ignav-com-cheapest-dates-request/)
 - [FareSearchRequest](https://apis.io/schemas/ignav-com/ignav-com-fare-search-request/)
 - [FareSearchResponseModel](https://apis.io/schemas/ignav-com/ignav-com-fare-search-response-model/)
+- [HealthResponseModel](https://apis.io/schemas/ignav-com/ignav-com-health-response-model/)
 - [OneWayRequest](https://apis.io/schemas/ignav-com/ignav-com-one-way-request/)
 - [RoundTripRequest](https://apis.io/schemas/ignav-com/ignav-com-round-trip-request/)
+- [StatusResponseModel](https://apis.io/schemas/ignav-com/ignav-com-status-response-model/)
 
 #### JSON-LD (1)
 
@@ -105,36 +115,50 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Ignav Com Context](https://apis.io/jsonld/ignav-com/ignav-com-context/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ignav Airports Api Phrasing Overlay](https://apis.io/overlays/ignav-com/ignav-com-airports-api-phrasing-overlay/)
+- [Ignav Fares Api Phrasing Overlay](https://apis.io/overlays/ignav-com/ignav-com-fares-api-phrasing-overlay/)
+- [Ignav Health Api Phrasing Overlay](https://apis.io/overlays/ignav-com/ignav-com-health-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [ignav-com API Rules](https://apis.io/rules/ignav-com/ignav-com-rules/)
+- [Ignav API Rules](https://apis.io/rules/ignav-com/ignav-com-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ignav Com Authentication](https://apis.io/security/ignav-com/ignav-com-authentication/)
-- [Ignav Com Domain Security](https://apis.io/security/ignav-com/ignav-com-domain-security/)
+- [Ignav Authentication](https://apis.io/security/ignav-com/ignav-com-authentication/)
+- [Ignav Domain Security](https://apis.io/security/ignav-com/ignav-com-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Ignav Com Scopes](https://apis.io/scopes/ignav-com/ignav-com-scopes/)
+- [Ignav Scopes](https://apis.io/scopes/ignav-com/ignav-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ignav Com Plans Pricing](https://apis.io/plans/ignav-com/ignav-com-plans-pricing/)
+- [Ignav Plans Pricing](https://apis.io/plans/ignav-com/ignav-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ignav Com Rate Limits](https://apis.io/rate-limits/ignav-com/ignav-com-rate-limits/)
+- [Ignav Rate Limits](https://apis.io/rate-limits/ignav-com/ignav-com-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Ignav Finops](https://apis.io/finops/ignav-com/ignav-com-finops/)
 
 ## Where to find this API
 
@@ -148,26 +172,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://ignav.com/signup)
 - [Terms of service](https://ignav.com/terms)
 - [Privacy policy](https://ignav.com/privacy)
+- [Status](https://ignav.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 57.9** — strong · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 53.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 58.1 |
-| Contract governance | 79.1 |
+| Discoverability | 75.0 |
+| Contract quality | 68.6 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 58.8 |
-| Access clarity | 63.7 |
+| Access clarity | 66.0 |
 
-**Agent readiness 55.3** — agent-ready (gated down from agent-native)
+**Agent readiness 50.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -187,8 +212,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ignav-com/](https://apis.io/providers/ignav-com/).
 
@@ -196,7 +226,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ignav-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ignav: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
